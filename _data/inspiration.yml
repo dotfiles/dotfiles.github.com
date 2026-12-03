@@ -516,3 +516,8 @@
   notes: Aesthetic and minimal dots for Arch i3 & hyprland
   stars: 55
   url: https://github.com/parazeeknova/dotfiles
+- forks: 0
+  name: gonafr
+  notes: Configurations and scripts to set up a development environment on macOS or Ubuntu.
+  stars: 0
+  url: https://github.com/gonafr/dotfiles
