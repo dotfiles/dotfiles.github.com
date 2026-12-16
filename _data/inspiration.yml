@@ -522,3 +522,10 @@
     Ubuntu.
   stars: 0
   url: https://github.com/gonafr/dotfiles
+- forks: 0
+  name: strtp-org
+  notes: sashko-bash, a zsh and bash setup for macOS and Linux on Oh My Zsh and Starship,
+    with short aliases, a menu of every command, 15 themes, a guided installer with backups
+    and undo, and an ask command that sends command output to a local or CLI AI model.
+  stars: 0
+  url: https://github.com/strtp-org/sashko-bash
