@@ -2,9 +2,9 @@
   name: thoughtbot/dotfiles
   notes: A base set of configs, plugins, scripts, and aliases for vim, tmux, git,
     ruby, and zsh.
-  stars: 8176
+  stars: 8179
   url: https://github.com/thoughtbot/dotfiles
-- forks: 368
+- forks: 367
   name: dotphiles
   notes: A community driven framework of dotfiles, for the usual terminal apps and
     shells, designed to work across multiple platforms and degrade for older versions
@@ -16,10 +16,10 @@
   notes: Bring your dotfile commands and configuration to any shell. Sensible defaults
     and hundreds of commands preloaded. Supports Bash, Zsh, Fish, Nu, Xonsh, Elvish,
     Dash, KornShell, macOS, Linux, Windows.
-  stars: 593
+  stars: 594
   url: https://github.com/bevry/dorothy
-- forks: 8307
+- forks: 8302
   name: mathiasbynens/dotfiles
   notes: Mathias's dotfiles; sensible hacker defaults for macOS.
-  stars: 31532
+  stars: 31541
   url: https://github.com/mathiasbynens/dotfiles
